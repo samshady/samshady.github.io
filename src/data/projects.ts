@@ -78,7 +78,7 @@ export const PROJECTS: Project[] = [
     id: 'iem-radar',
     title: 'IEM Radar & Chi-Fi Notes',
     tagline: 'Acoustic database & ear-canal guide',
-    description: 'Acoustic consensus database evaluating 30 budget in-ear monitors with nozzle dimensions, sound curves, and YouTube demos.',
+    description: 'Acoustic consensus database evaluating 35 budget in-ear monitors with nozzle dimensions, sound curves, and YouTube demos.',
     category: 'radars',
     url: 'https://samshady.github.io/iem-radar/',
     github: 'https://github.com/samshady/iem-radar',
