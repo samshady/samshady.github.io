@@ -1,5 +1,4 @@
 import React from 'react';
-import { GithubIcon } from './GithubIcon';
 
 export const Footer: React.FC = () => {
   return (
@@ -8,27 +7,12 @@ export const Footer: React.FC = () => {
         {/* Left Note */}
         <div className="flex items-center gap-2">
           <span>Curated by</span>
-          <a
-            href="https://github.com/samshady"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-bold text-[#cba6f7] hover:underline"
-          >
-            Sam Shady
-          </a>
+          <span className="font-bold text-[#cba6f7]">Sam Shady</span>
         </div>
 
-        {/* Right Links */}
-        <div className="flex items-center gap-4">
-          <a
-            href="https://github.com/samshady"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-1.5 hover:text-[#cdd6f4] transition-colors"
-          >
-            <GithubIcon className="w-4 h-4" />
-            <span>GitHub Profile</span>
-          </a>
+        {/* Right Note */}
+        <div className="flex items-center gap-4 font-mono text-[#6c7086]">
+          <span>samshady.dev</span>
         </div>
       </div>
     </footer>

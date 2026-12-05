@@ -42,7 +42,6 @@ export const PROJECTS: Project[] = [
     description: 'Fast, private tier list maker with animated GIFs, text cards, 1v1 gauntlet ranking, zero-knowledge encrypted short links, and crisp high-resolution image exports.',
     category: 'tools',
     url: 'https://tier.samshady.dev/',
-    github: 'https://github.com/samshady/tier-builder',
     accentColor: '#fab387', // Peach
     badges: ['React 19', '@dnd-kit', 'IndexedDB', 'E2E Share'],
     icon: 'layers',
@@ -55,7 +54,6 @@ export const PROJECTS: Project[] = [
     description: 'Curated sub-€80 watches tailored for 15 to 17 cm wrists with true lug-to-lug dimensions and movement benchmarks.',
     category: 'radars',
     url: 'https://watches.samshady.dev/',
-    github: 'https://github.com/samshady/watch-radar',
     accentColor: '#f9e2af', // Amber
     badges: ['Horology', 'Seiko NH35/VH31', 'Sapphire', 'Alloy Bench'],
     icon: 'watch',
@@ -68,7 +66,6 @@ export const PROJECTS: Project[] = [
     description: 'Interactive European price tracker, PortMaster readiness matrix, and custom firmware guide for handheld gaming.',
     category: 'radars',
     url: 'https://handhelds.samshady.dev/',
-    github: 'https://github.com/samshady/retro-handhelds-radar',
     accentColor: '#a6e3a1', // Emerald
     badges: ['muOS/OnionOS', 'PortMaster', 'Anbernic/Miyoo', 'EU Pricing'],
     icon: 'gamepad-2',
@@ -81,7 +78,6 @@ export const PROJECTS: Project[] = [
     description: 'Acoustic consensus database evaluating 35 budget in-ear monitors with nozzle dimensions, sound curves, and on-demand YouTube demos.',
     category: 'radars',
     url: 'https://iems.samshady.dev/',
-    github: 'https://github.com/samshady/iem-radar',
     accentColor: '#cba6f7', // Mauve
     badges: ['Audiophile', 'Harman Target', 'Nozzle Specs', 'Sound Demos'],
     icon: 'headphones',
@@ -94,7 +90,6 @@ export const PROJECTS: Project[] = [
     description: 'Specialty coffee discovery PWA with live opening hours, MapLibre GL vector tiles, and personal visit logger.',
     category: 'local',
     url: 'https://cafes.samshady.dev/',
-    github: 'https://github.com/samshady/halle-cafes',
     accentColor: '#f5e0dc', // Rosewater
     badges: ['PWA', 'MapLibre GL', 'Vector Tiles', 'Offline-First'],
     icon: 'coffee',

@@ -91,4 +91,8 @@ test('Verify projects catalog contains core live projects', () => {
   assert.ok(!projectsTs.includes('tail614c50'));
   assert.ok(!projectsTs.includes('.ts.net'));
   assert.ok(!projectsTs.includes('localhost:8090'));
+  assert.ok(!projectsTs.includes('github.com'));
+
+  const footerTsx = fs.readFileSync(path.resolve('src/components/Footer.tsx'), 'utf8');
+  assert.ok(!footerTsx.includes('github.com'));
 });
