@@ -139,30 +139,27 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
 
         {/* Action Buttons */}
         <div className="flex items-center gap-2 pt-3 border-t border-[#313244]">
-          <a
-            href={project.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            title="Open public / mobile version"
-            className="tactile-btn flex-1 py-2.5 px-4 rounded-xl font-display font-bold text-xs md:text-sm text-[#11111b] flex items-center justify-center gap-2 shadow-sm transition-all"
-            style={{
-              backgroundColor: project.accentColor,
-            }}
-          >
-            <span>{project.localUrl ? 'Public / Phone' : 'Launch App'}</span>
-            <ExternalLink className="w-4 h-4" />
-          </a>
-
-          {project.localUrl && (
-            <a
-              href={project.localUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              title="Open local laptop version (localhost:8090)"
-              className="tactile-btn py-2.5 px-3 rounded-xl bg-[#181825] hover:bg-[#313244] text-[#cdd6f4] border border-[#313244] flex items-center justify-center gap-1.5 font-display font-semibold text-xs md:text-sm shadow-sm transition-all"
+          {project.isLocalOnly || !project.url ? (
+            <div
+              title="Runs exclusively on private local workstation / Tailscale mesh"
+              className="flex-1 py-2.5 px-4 rounded-xl font-display font-semibold text-xs md:text-sm bg-[#181825] text-[#a6adc8] border border-[#313244] flex items-center justify-center gap-2 select-none"
             >
               <Laptop className="w-4 h-4 text-[#89b4fa]" />
-              <span>Local</span>
+              <span>Private Workstation (Tailnet)</span>
+            </div>
+          ) : (
+            <a
+              href={project.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Launch application"
+              className="tactile-btn flex-1 py-2.5 px-4 rounded-xl font-display font-bold text-xs md:text-sm text-[#11111b] flex items-center justify-center gap-2 shadow-sm transition-all"
+              style={{
+                backgroundColor: project.accentColor,
+              }}
+            >
+              <span>Launch App</span>
+              <ExternalLink className="w-4 h-4" />
             </a>
           )}
 

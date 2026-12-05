@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "samshady-hub",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "assets": {
+    "directory": "./dist-cf"
+  },
+  "routes": [
+    {
+      "pattern": "samshady.dev",
+      "custom_domain": true
+    }
+  ]
+}

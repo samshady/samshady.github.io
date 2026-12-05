@@ -7,7 +7,7 @@ function scanFiles(dir, extensions = ['.ts', '.tsx', '.html', '.css', '.md']) {
   let results = [];
   const list = fs.readdirSync(dir);
   for (const file of list) {
-    if (file === 'node_modules' || file === 'dist' || file === '.git') continue;
+    if (file === 'node_modules' || file === 'dist' || file === 'dist-cf' || file === '.git') continue;
     const fullPath = path.join(dir, file);
     const stat = fs.statSync(fullPath);
     if (stat && stat.isDirectory()) {
@@ -53,17 +53,17 @@ test('Enforce zero em-dashes across all source and data files', () => {
   );
 });
 
-test('Verify required font links exist in index.html', () => {
-  const indexHtml = fs.readFileSync(path.resolve('index.html'), 'utf8');
-  assert.ok(indexHtml.includes('Bricolage+Grotesque'));
-  assert.ok(indexHtml.includes('Inter'));
-  assert.ok(indexHtml.includes('JetBrains+Mono'));
+test('Verify required font links exist in hub.html', () => {
+  const hubHtml = fs.readFileSync(path.resolve('hub.html'), 'utf8');
+  assert.ok(hubHtml.includes('Bricolage+Grotesque'));
+  assert.ok(hubHtml.includes('Inter'));
+  assert.ok(hubHtml.includes('JetBrains+Mono'));
 });
 
-test('Verify favicon.svg exists and is referenced in index.html', () => {
+test('Verify favicon.svg exists and is referenced in hub.html', () => {
   assert.ok(fs.existsSync(path.resolve('public/favicon.svg')));
-  const indexHtml = fs.readFileSync(path.resolve('index.html'), 'utf8');
-  assert.ok(indexHtml.includes('favicon.svg'));
+  const hubHtml = fs.readFileSync(path.resolve('hub.html'), 'utf8');
+  assert.ok(hubHtml.includes('favicon.svg'));
 });
 
 test('Verify mobile touch target standards in index.css', () => {
@@ -82,10 +82,13 @@ test('Verify projects catalog contains core live projects', () => {
   assert.ok(projectsTs.includes('iem-radar'));
   assert.ok(projectsTs.includes('halle-cafes'));
 
-  // Ensure removed projects are not in catalog
+  // Ensure removed projects and private Tailscale/localhost leaks are not in catalog
   assert.ok(!projectsTs.includes('diana-reyn'));
   assert.ok(!projectsTs.includes('erfurt-trip'));
   assert.ok(!projectsTs.includes('gestekarte-demo'));
   assert.ok(!projectsTs.includes('rail-flow-release-notes'));
   assert.ok(!projectsTs.includes('halle-dash'));
+  assert.ok(!projectsTs.includes('tail614c50'));
+  assert.ok(!projectsTs.includes('.ts.net'));
+  assert.ok(!projectsTs.includes('localhost:8090'));
 });
