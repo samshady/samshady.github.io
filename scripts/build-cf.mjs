@@ -19,6 +19,10 @@ const headers = `/*
   Referrer-Policy: no-referrer
   Permissions-Policy: interest-cohort=(), camera=(), microphone=(), geolocation=()
   Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
 `;
 
 fs.writeFileSync(path.join(cfDir, '_headers'), headers, 'utf8');

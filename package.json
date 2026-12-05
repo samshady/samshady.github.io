@@ -9,7 +9,8 @@
     "lint": "oxlint",
     "test": "node --test tests/quality.test.js",
     "preview": "vite preview",
-    "deploy": "tsc -b && vite build && git add -f dist && TREE_ID=$(git write-tree --prefix=dist) && COMMIT_ID=$(git commit-tree $TREE_ID -m 'deploy: update sam.fun hub') && git push origin $COMMIT_ID:refs/heads/gh-pages --force && git reset HEAD dist"
+    "build:cf": "tsc -b && vite build && node scripts/build-cf.mjs",
+    "deploy": "npm test && npm run build:cf && wrangler deploy"
 
 
   },
