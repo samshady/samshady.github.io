@@ -14,6 +14,7 @@ import {
   Sparkles,
   Mic,
   Laptop,
+  ShieldCheck,
 } from 'lucide-react';
 import { GithubIcon } from './GithubIcon';
 import type { Project } from '../data/projects';
@@ -39,6 +40,8 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
         return <Headphones {...props} />;
       case 'coffee':
         return <Coffee {...props} />;
+      case 'shield-check':
+        return <ShieldCheck {...props} />;
       case 'book-open':
         return <BookOpen {...props} />;
       case 'compass':

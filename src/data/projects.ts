@@ -95,4 +95,16 @@ export const PROJECTS: Project[] = [
     icon: 'coffee',
     previewImage: './previews/halle-cafes.svg',
   },
+  {
+    id: 'safestep',
+    title: 'SafeStep',
+    tagline: 'Evidence-based personal safety guide (DE)',
+    description: 'Situational personal safety playbooks, free German SOS setup checklist, vetted tools, and WaffG legal fact-checks with zero tracking.',
+    category: 'local',
+    url: 'https://safety.samshady.dev/',
+    accentColor: '#94e2d5', // Teal
+    badges: ['Germany Law', 'Playbooks', 'Offline Print', 'Zero Tracking'],
+    icon: 'shield-check',
+    previewImage: './previews/safestep.svg',
+  },
 ];
