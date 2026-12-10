@@ -65,7 +65,7 @@ export const App: React.FC = () => {
             onSelectCategory={setActiveCategory}
             projects={PROJECTS}
           />
-          <span className="font-mono text-xs text-[#6c7086] self-end sm:self-auto flex-shrink-0">
+          <span className="font-mono text-xs text-[#9399b2] self-end sm:self-auto flex-shrink-0">
             Showing {filteredProjects.length} of {PROJECTS.length} apps
           </span>
         </div>
@@ -82,10 +82,10 @@ export const App: React.FC = () => {
         {/* Empty State */}
         {filteredProjects.length === 0 && (
           <div className="py-20 flex flex-col items-center justify-center text-center gap-3 bg-[#1e1e2e]/50 border border-dashed border-[#313244] rounded-2xl p-8">
-            <Compass className="w-10 h-10 text-[#6c7086]" />
-            <h3 className="font-display font-bold text-lg text-[#cdd6f4]">
+            <Compass className="w-10 h-10 text-[#9399b2]" />
+            <h2 className="font-display font-bold text-lg text-[#cdd6f4]">
               No projects found
-            </h3>
+            </h2>
             <p className="text-xs text-[#a6adc8] max-w-md">
               No tools or radars matched "{searchQuery}". Try searching for categories like "radars", "PWA", "React", or "audio".
             </p>

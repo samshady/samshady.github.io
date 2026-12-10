@@ -74,20 +74,20 @@ export const Header: React.FC<HeaderProps> = ({
         <div className="flex items-center gap-2.5 w-full md:w-auto">
           {/* Search bar */}
           <div className="relative flex-1 md:w-72">
-            <Search className="w-4 h-4 text-[#6c7086] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+            <Search className="w-4 h-4 text-[#9399b2] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
               ref={searchInputRef}
               type="text"
               placeholder="Search tools & radars (press /)..."
               value={searchQuery}
               onChange={(e) => onSearchChange(e.target.value)}
-              className="w-full bg-[#1e1e2e] border border-[#313244] focus:border-[#cba6f7] text-xs text-[#cdd6f4] rounded-xl pl-9 pr-8 py-2.5 outline-none transition-colors"
+              className="w-full bg-[#1e1e2e] border border-[#313244] focus:border-[#cba6f7] text-xs text-[#cdd6f4] placeholder:text-[#9399b2] placeholder:opacity-100 rounded-xl pl-9 pr-8 py-2.5 outline-none transition-colors"
             />
             {searchQuery && (
               <button
                 type="button"
                 onClick={() => onSearchChange('')}
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-xs text-[#6c7086] hover:text-[#cdd6f4]"
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-xs text-[#9399b2] hover:text-[#cdd6f4]"
               >
                 ✕
               </button>

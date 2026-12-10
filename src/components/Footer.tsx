@@ -11,7 +11,7 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Right Note */}
-        <div className="flex items-center gap-4 font-mono text-[#6c7086]">
+        <div className="flex items-center gap-4 font-mono text-[#9399b2]">
           <span>samshady.dev</span>
         </div>
       </div>

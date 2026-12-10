@@ -113,9 +113,9 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
 
         {/* Bottom Title Bar overlayed over preview base */}
         <div className="absolute bottom-3 left-4 right-4 z-10 flex flex-col">
-          <h3 className="font-display font-extrabold text-xl text-white drop-shadow-md leading-tight group-hover:text-[#cba6f7] transition-colors">
+          <h2 className="font-display font-extrabold text-xl text-white drop-shadow-md leading-tight group-hover:text-[#cba6f7] transition-colors">
             {project.title}
-          </h3>
+          </h2>
           <p className="text-xs font-medium text-[#cdd6f4] drop-shadow line-clamp-1 mt-0.5">
             {project.tagline}
           </p>
