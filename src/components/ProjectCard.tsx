@@ -90,7 +90,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
         {/* Top Badges Row */}
         <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between z-10">
           <span
-            className="text-[11px] font-mono font-bold uppercase tracking-wider px-2.5 py-1 rounded-full border shadow-md backdrop-blur-md"
+            className="text-xs font-mono font-bold uppercase tracking-wider px-2.5 py-1 rounded-full border shadow-md backdrop-blur-md"
             style={{
               backgroundColor: `${project.accentColor}30`,
               color: project.accentColor,
@@ -133,7 +133,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
           {project.badges.map((badge) => (
             <span
               key={badge}
-              className="text-[11px] font-mono text-[#a6adc8] bg-[#181825] border border-[#313244] px-2 py-0.5 rounded"
+              className="text-xs font-mono text-[#a6adc8] bg-[#181825] border border-[#313244] px-2 py-0.5 rounded"
             >
               {badge}
             </span>

@@ -60,7 +60,7 @@ export const Header: React.FC<HeaderProps> = ({
               <span className="font-display font-black text-xl md:text-2xl text-[#cdd6f4] tracking-tight">
                 sam.fun
               </span>
-              <span className="text-[10px] font-mono text-[#a6adc8] bg-[#313244] px-2 py-0.5 rounded-full border border-[#45475a]">
+              <span className="text-xs font-mono text-[#a6adc8] bg-[#313244] px-2 py-0.5 rounded-full border border-[#45475a]">
                 by Sam Shady
               </span>
             </div>
@@ -81,7 +81,7 @@ export const Header: React.FC<HeaderProps> = ({
               placeholder="Search tools & radars (press /)..."
               value={searchQuery}
               onChange={(e) => onSearchChange(e.target.value)}
-              className="w-full bg-[#1e1e2e] border border-[#313244] focus:border-[#cba6f7] text-xs text-[#cdd6f4] placeholder:text-[#9399b2] placeholder:opacity-100 rounded-xl pl-9 pr-8 py-2.5 outline-none transition-colors"
+              className="w-full min-h-[44px] bg-[#1e1e2e] border border-[#313244] focus:border-[#cba6f7] text-xs text-[#cdd6f4] placeholder:text-[#9399b2] placeholder:opacity-100 rounded-xl pl-9 pr-8 py-2.5 outline-none transition-colors"
             />
             {searchQuery && (
               <button

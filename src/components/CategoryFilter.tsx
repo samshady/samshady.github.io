@@ -38,7 +38,7 @@ export const CategoryFilter: React.FC<CategoryFilterProps> = ({
           >
             <span>{cat.label}</span>
             <span
-              className={`text-[10px] font-mono px-1.5 py-0.2 rounded-full ${
+              className={`text-xs font-mono px-1.5 py-0.5 rounded-full ${
                 isActive ? 'bg-[#11111b]/20 text-[#11111b]' : 'bg-[#313244] text-[#a6adc8]'
               }`}
             >
