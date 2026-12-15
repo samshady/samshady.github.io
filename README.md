@@ -1,32 +1,24 @@
-# React + TypeScript + Vite
+# samshady.dev / samshady.github.io
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal web playground hub and subdomain directory (`samshady.dev`), with apex redirect from `samshady.github.io` to [samrana.de](https://samrana.de).
 
-Currently, two official plugins are available:
+## Live Subdomains
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [tier.samshady.dev](https://tier.samshady.dev) - Interactive tier-list builder
+- [safety.samshady.dev](https://safety.samshady.dev) - Bilingual personal safety & emergency quick-reference PWA
+- [cafes.samshady.dev](https://cafes.samshady.dev) - Halle (Saale) specialty coffee & cafe guide
+- [iems.samshady.dev](https://iems.samshady.dev) - Chi-Fi IEM comparison radar
+- [watches.samshady.dev](https://watches.samshady.dev) - Sub-80 EUR watch & lug-to-lug guide
+- [handhelds.samshady.dev](https://handhelds.samshady.dev) - Retro handhelds comparison radar
 
-## React Compiler
+## Development
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm ci
+npm run dev
+npm run build
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## License
+
+MIT
